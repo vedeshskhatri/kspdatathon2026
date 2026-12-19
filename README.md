@@ -15,9 +15,11 @@ An end-to-end, AI-powered platform for crime analytics, spatial profiling, syndi
   <img src="https://img.shields.io/badge/Tailwind_CSS-UI-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/D3.js-Graphs-F9A03C?style=for-the-badge&logo=d3dotjs&logoColor=0B1220" alt="D3.js" />
   <img src="https://img.shields.io/badge/Serverless-Cloud_Ready-14B8A6?style=for-the-badge&logo=serverless&logoColor=white" alt="Serverless" />
+  <a href="https://slate-source-shqeshnc.onslate.in"><img src="https://img.shields.io/badge/Live_Demo-Open_App-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
 </p>
 
 <p>
+  <a href="https://slate-source-shqeshnc.onslate.in"><strong>🚀 Live Demo</strong></a> •
   <a href="#-the-problem--solution">Problem &amp; Solution</a> •
   <a href="#-live-application-screenshots">Screenshots</a> •
   <a href="#-end-to-end-pipeline">Pipeline</a> •
@@ -317,6 +319,10 @@ nextjs/
 
 ## 🚀 Getting Started
 
+### 🌐 Live Application
+
+Access the deployed platform directly at: **[https://slate-source-shqeshnc.onslate.in](https://slate-source-shqeshnc.onslate.in)**
+
 ### Prerequisites
 
 - **Node.js** `18+` and **npm**
@@ -336,7 +342,7 @@ npm install
 npm run dev
 ```
 
-Visit [http://localhost:3000](http://localhost:3000) in your browser.
+For the live deployed instance, visit **[https://slate-source-shqeshnc.onslate.in](https://slate-source-shqeshnc.onslate.in)**.
 
 ### Production Build
 
