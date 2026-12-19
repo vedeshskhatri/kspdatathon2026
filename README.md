@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./docs/images/hero-banner.jpg" alt="DRISHTI — AI-Powered Crime Intelligence, Spatial Analytics & Investigation Platform" width="100%" />
+<img src="./docs/images/01-landing.jpg" alt="DRISHTI Landing Page — Control Room Entry with Role-Based Access" width="100%" />
 
 # DRISHTI
 
@@ -19,7 +19,7 @@ An end-to-end, AI-powered platform for crime analytics, spatial profiling, syndi
 
 <p>
   <a href="#-the-problem--solution">Problem &amp; Solution</a> •
-  <a href="#-product-showcase">Showcase</a> •
+  <a href="#-live-application-screenshots">Screenshots</a> •
   <a href="#-end-to-end-pipeline">Pipeline</a> •
   <a href="#-role-based-workspaces">Workspaces</a> •
   <a href="#-system-architecture">Architecture</a> •
@@ -36,7 +36,7 @@ An end-to-end, AI-powered platform for crime analytics, spatial profiling, syndi
 
 **DRISHTI** is a full-stack intelligence and investigation platform designed to unify how **field officers**, **crime analysts**, and **command supervisors** work with case data.
 
-Instead of treating incident reports as static digital paperwork trapped inside separate station silos, DRISHTI links cases, vehicles, associates, locations, and legal workflows inside one responsive web application — complete with conversational AI, voice interaction, 2D/3D spatial maps, network graphs, and structured legal dossier generation.
+Instead of treating incident reports as static digital paperwork trapped inside separate station silos, DRISHTI links cases, vehicles, associates, locations, and legal workflows inside one responsive web application — complete with conversational AI, voice interaction, 2D/3D spatial maps, interactive investigation walls, suspect rosters, surveillance feeds, and structured legal dossier generation.
 
 ---
 
@@ -48,38 +48,53 @@ Traditional record-keeping systems are built to **store** reports, not **reason*
 | :--- | :--- | :--- |
 | **Cross-Station Visibility** | Reports stay locked inside individual stations; repeat patterns across districts are missed. | Automatically correlates cases, entities, and patterns across jurisdictions. |
 | **Search & Discovery** | Keyword-only search fails when similar crimes are worded differently. | Semantic & vector-based *modus operandi* (MO) matching links cases by method, tools, timing, and target. |
-| **Network Investigation** | Manual phone calls and spreadsheets to connect suspects, vehicles, and handlers. | Interactive D3 & 3D syndicate graphs expose hidden multi-hop links in one view. |
+| **Network Investigation** | Manual phone calls and spreadsheets to connect suspects, vehicles, and handlers. | Interactive investigation wall, syndicate cards, nexus matrix, and D3 network graphs expose multi-hop links in one view. |
 | **Spatial Targeting** | Static pin maps with no prioritization or geographic anchor modeling. | Dynamic 2D/3D hotspot heatmaps, 24×7 temporal matrices, and Rossmo geographic profiling. |
-| **Surveillance Continuity** | Dead video tiles and disconnected vehicle sightings. | Camera wall with fallback resilience plus automated ANPR geo-trail reconstruction. |
+| **Surveillance Continuity** | Dead video tiles and disconnected vehicle sightings. | Multi-stream camera command wall with fallback resilience plus ANPR geo-trail reconstruction. |
 | **Approvals & Evidence** | Slow paper approvals and inconsistent legal citations. | Digital sanctions/warrant clearance queues and structured, printable court dossier generation. |
 | **Field Usability** | Desktop-heavy forms slow down officers on duty. | Browser-based, mobile-friendly interface with voice co-pilot and multilingual support. |
 
 ---
 
-## 🖥️ Product Showcase
+## 🖥️ Live Application Screenshots
 
-<div align="center">
-  <img src="./docs/images/ui-showcase.jpg" alt="DRISHTI Platform Showcase — MO Linkage & Matcher, 3D Geospatial Hotspot Map, and Syndicate Network Graph" width="100%" />
-  <br />
-  <sub><em>Unified view combining 3D spatial hotspot density mapping, the MO Linkage &amp; Matcher forensic workbench, and interactive syndicate network graphs.</em></sub>
-</div>
+All screenshots below are captured directly from the working DRISHTI web application.
 
-### Key Highlights at a Glance
+### 1. Command Console Overview (`/dashboard`)
+Real-time operational overview featuring urgent corridor alerts, active warrants, ANPR node status, monthly resolution KPIs, recent incident archive, and the floating voice orb.
 
-- **🎙️ Voice & Conversational Co-Pilot** — Interact via text or voice through an animated WebGL orb (`DrishtiOrb.jsx`) that returns structured answers paired with the most relevant visualization automatically.
-- **🧬 6-Engine Forensic Workbench** — MO vector matching, 24×7 forecasting matrix, Rossmo geographic profiling, multi-sensor telemetry fusion, ACH hypothesis scoring, and legal dossier export.
-- **🕸️ Syndicate Graph Explorer** — Explore links between primary suspects, co-accused associates, linked cases, vehicles, and handlers.
-- **🗺️ Spatial Radar & Geo-Trails** — 2D/3D risk density maps alongside camera-by-camera vehicle movement timelines.
-- **🛡️ Supervisory Command & Auditability** — Warrant approval queues, case assignments, patrol fleet dispatch maps, escalations, and compliance audit logs.
-- **🌐 Multilingual & Theme-Ready** — Switch languages and light/dark themes dynamically, with a quick role switcher for testing and demonstrations.
+<img src="./docs/images/02-overview.jpg" alt="DRISHTI Field Operations Overview Dashboard" width="100%" />
+
+---
+
+### 2. Spatial Intelligence & Live Surveillance
+
+| 2D / 3D Live Crime Map (`/dashboard/map`) | CCTV & ANPR Surveillance Command (`/dashboard/surveillance`) |
+| :---: | :---: |
+| <img src="./docs/images/03-crime-map.jpg" alt="Live 2D and 3D Crime Hotspot Map" width="100%" /> | <img src="./docs/images/07-surveillance.jpg" alt="CCTV and ANPR Surveillance Command Wall" width="100%" /> |
+| Interactive hotspot map with `3D` / `2D` toggle, corridor tracking, and live risk cluster indicators. | Multi-stream camera grid with filters for **All Feeds**, **Online Only**, **ANPR Readers**, and **Face AI Sensors**. |
+
+---
+
+### 3. Syndicate Investigation Wall & Evidence Board (`/dashboard/network`)
+
+| Syndicate Nexus & Wall View | Full Evidence & Lead Pin-Board |
+| :---: | :---: |
+| <img src="./docs/images/04-investigation-wall.jpg" alt="Criminal Syndicate and Gang Nexus Investigation Wall" width="100%" /> | <img src="./docs/images/05-evidence-board.jpg" alt="Interactive Evidence and Field Lead Pin-Board" width="100%" /> |
+| Switch between **Investigation Wall**, **Syndicate Cards**, **Nexus Matrix**, and **Predictive Routes**. | Consolidates suspect cards, facial matches, toll hits, seized evidence logs, and officer-pinned field leads. |
+
+---
+
+### 4. Suspect Roster & Live Intelligence Feed
+
+| Suspects & Persons of Interest (`/dashboard/suspect`) | Live Crime Intelligence Feed (`/dashboard/news`) |
+| :---: | :---: |
+| <img src="./docs/images/06-suspect-roster.jpg" alt="Suspects and Persons of Interest Roster" width="100%" /> | <img src="./docs/images/08-live-news.jpg" alt="Live Crime Intelligence News Feed" width="100%" /> |
+| Filterable watchlist with recidivism scores, tracking coverage gauge, and live ANPR intercept alerts. | Real-time aggregated law enforcement news stream with regional filtering and instant refresh. |
 
 ---
 
 ## 🔄 End-to-End Pipeline
-
-<div align="center">
-  <img src="./docs/images/pipeline.jpg" alt="DRISHTI End-to-End Investigation Pipeline: Ingest, Understand, Connect, Act" width="100%" />
-</div>
 
 ```mermaid
 flowchart LR
@@ -97,7 +112,7 @@ flowchart LR
     end
 
     subgraph S3["3. CONNECT"]
-        C1["Syndicate Network Graph"]
+        C1["Syndicate Network & Wall"]
         C2["3D Density & Rossmo Profiler"]
         C3["Series Matching & Alerts"]
     end
@@ -141,7 +156,7 @@ flowchart TD
 
 | Role | Entry Route | Available Modules |
 | :--- | :--- | :--- |
-| **Field Officer / Inspector** | `/dashboard` | `/dashboard/fir` (Registry) · `/dashboard/fir/new` (New Intake) · `/dashboard/fir/panchanama` (Scene Report Drafting) · `/dashboard/fir/[...id]` (Case Detail) · `/dashboard/map` (2D/3D Map) · `/dashboard/network` (Syndicate Graph) · `/dashboard/surveillance` (Camera Wall) · `/dashboard/trail` (ANPR Geo-Trail) · `/dashboard/suspect` & `/dashboard/suspect/[slug]` (Profiles) · `/dashboard/analytics` · `/dashboard/statutes` · `/dashboard/hierarchy` · `/dashboard/logs` · `/dashboard/news` · `/dashboard/chat` |
+| **Field Officer / Inspector** | `/dashboard` | `/dashboard/fir` (Registry) · `/dashboard/fir/new` (New Intake) · `/dashboard/fir/panchanama` (Scene Report Drafting) · `/dashboard/fir/[...id]` (Case Detail) · `/dashboard/map` (2D/3D Map) · `/dashboard/network` (Syndicate Wall & Graph) · `/dashboard/surveillance` (Camera Wall) · `/dashboard/trail` (ANPR Geo-Trail) · `/dashboard/suspect` & `/dashboard/suspect/[slug]` (Profiles) · `/dashboard/analytics` · `/dashboard/statutes` · `/dashboard/hierarchy` · `/dashboard/logs` · `/dashboard/news` · `/dashboard/chat` |
 | **Crime Analyst** | `/analyst` | `/analyst` (Intelligence Overview) · `/analyst/workbench` (6-Engine Forensic Suite) · `/analyst/heatmap` (Density Heatmap) · `/analyst/network` (Cross-Jurisdiction Syndicates) · `/analyst/patterns` (Pattern & MO Intel) · `/analyst/watchlist` (Recidivism Watchlist) · `/analyst/reports` · `/analyst/chat` |
 | **Command Supervisor** | `/supervisor` | `/supervisor` (Operations Command) · `/supervisor/performance` (Officer & Station Metrics) · `/supervisor/assignment` (Case Assignment) · `/supervisor/approvals` (Sanctions & Warrants Queue) · `/supervisor/dispatch` (Patrol Fleet Map) · `/supervisor/network` (Cross-Station Network) · `/supervisor/escalations` · `/supervisor/audit` (Audit & Compliance Logs) · `/supervisor/chat` |
 
@@ -189,9 +204,9 @@ sequenceDiagram
 ```mermaid
 flowchart TB
     subgraph Client["Presentation Layer (Next.js App Router + React)"]
-        Pages["Role Workspaces\n/dashboard · /analyst · /supervisor"]
-        Components["Voice Orb · Co-Pilot · 2D/3D Maps · D3 Graphs"]
-        Context["LanguageContext · Telemetry Contexts · ThemeProvider"]
+        Pages["Role Workspaces (/dashboard, /analyst, /supervisor)"]
+        Components["Voice Orb, Co-Pilot, 2D/3D Maps, D3 Graphs"]
+        Context["LanguageContext, Telemetry Contexts, ThemeProvider"]
     end
 
     subgraph Edge["API & Orchestration Layer (Next.js API Routes)"]
@@ -199,7 +214,7 @@ flowchart TB
         CaseRoutes["Case, Search & Export Routes"]
         GeoRoutes["Spatial, Network & ANPR Routes"]
         CmdRoutes["Supervisor Command Routes"]
-        Guard["fetch-with-fallback.js\n(Timeouts · Cache · Fallback)"]
+        Guard["fetch-with-fallback.js (Timeouts, Cache, Fallback)"]
     end
 
     subgraph Cloud["Cloud & Data Services (Zoho Catalyst + Local Fallbacks)"]
@@ -208,7 +223,7 @@ flowchart TB
         ML["QuickML & Zia AI / OCR"]
         FS["Stratus File Store (Attachments)"]
         Auth["Authentication & RBAC"]
-        Local["Deterministic Rule Engine\n& Demo Datasets"]
+        Local["Deterministic Rule Engine & Demo Datasets"]
     end
 
     Pages --> Components
@@ -348,9 +363,9 @@ Create `nextjs/.env.local` when integrating live cloud, LLM, OCR, or voice backe
 
 ```mermaid
 flowchart LR
-    P1["Phase 1\nBody-Worn Camera Sync"] --> P2["Phase 2\nTamper-Proof Evidence Vault"]
-    P2 --> P3["Phase 3\nHighway Toll-Gate Intercept"]
-    P3 --> P4["Phase 4\nAI Voice Helpline & SLA Tracker"]
+    P1["Phase 1: Body-Worn Camera Sync"] --> P2["Phase 2: Tamper-Proof Evidence Vault"]
+    P2 --> P3["Phase 3: Highway Toll-Gate Intercept"]
+    P3 --> P4["Phase 4: AI Voice Helpline & SLA Tracker"]
 ```
 
 | Milestone | Focus | Problem Solved |
